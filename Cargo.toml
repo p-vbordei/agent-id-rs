@@ -31,3 +31,7 @@ once_cell = "1.19"
 [dev-dependencies]
 tokio = { version = "1", features = ["full"] }
 regex-lite = "0.1"
+
+[[example]]
+name = "quickstart"
+path = "examples/quickstart.rs"
