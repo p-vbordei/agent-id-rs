@@ -1,4 +1,4 @@
-use agent_id::{did_key_from_public_key, generate_key_pair, issue, verify, IssueOptions, VerifyOptions};
+use kindred_agent_id::{did_key_from_public_key, generate_key_pair, issue, verify, IssueOptions, VerifyOptions};
 use serde_json::{json, Map, Value};
 
 fn subject_map(agent_did: &str, principal_did: &str) -> Map<String, Value> {

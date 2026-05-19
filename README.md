@@ -16,7 +16,7 @@
 ## Install
 
 ```bash
-cargo add agent-id
+cargo add kindred-agent-id
 ```
 
 ## Quickstart

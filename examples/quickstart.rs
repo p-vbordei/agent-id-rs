@@ -2,7 +2,7 @@
 //!
 //! Mirrors `examples/demo.ts` from the TypeScript reference.
 
-use agent_id::{
+use kindred_agent_id::{
     did_key_from_public_key, generate_key_pair, issue, verify, IssueOptions, VerifyOptions,
 };
 use chrono::Utc;

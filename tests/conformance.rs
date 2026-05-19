@@ -4,8 +4,8 @@ use std::path::PathBuf;
 use std::pin::Pin;
 use std::sync::Arc;
 
-use agent_id::resolve::FetchResponse;
-use agent_id::{verify, VerifyOptions};
+use kindred_agent_id::resolve::FetchResponse;
+use kindred_agent_id::{verify, VerifyOptions};
 use chrono::{DateTime, Utc};
 use serde::Deserialize;
 use serde_json::Value;
@@ -101,7 +101,7 @@ async fn all_vectors_pass() {
 
 fn stub_fetch(
     fixtures: std::collections::HashMap<String, Value>,
-) -> agent_id::resolve::FetchFn {
+) -> kindred_agent_id::resolve::FetchFn {
     Arc::new(move |url: String| {
         let fixtures = fixtures.clone();
         Box::pin(async move {
@@ -115,6 +115,6 @@ fn stub_fetch(
                     body: b"not found".to_vec(),
                 }),
             }
-        }) as Pin<Box<dyn std::future::Future<Output = Result<FetchResponse, agent_id::Error>> + Send>>
+        }) as Pin<Box<dyn std::future::Future<Output = Result<FetchResponse, kindred_agent_id::Error>> + Send>>
     })
 }

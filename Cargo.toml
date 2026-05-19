@@ -1,5 +1,5 @@
 [package]
-name = "agent-id"
+name = "kindred-agent-id"
 version = "0.1.0"
 edition = "2021"
 authors = ["Vlad Bordei <bordeivlad@gmail.com>"]

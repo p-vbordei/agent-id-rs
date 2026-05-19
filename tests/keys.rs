@@ -1,4 +1,4 @@
-use agent_id::{
+use kindred_agent_id::{
     base58btc_decode, base58btc_encode, did_key_from_public_key, generate_key_pair,
     public_key_from_did_key, verification_method_id,
 };
