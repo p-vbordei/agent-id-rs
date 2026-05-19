@@ -9,7 +9,7 @@ repository = "https://github.com/p-vbordei/agent-id-rs"
 homepage = "https://github.com/p-vbordei/agent-id-rs"
 documentation = "https://docs.rs/agent-id"
 readme = "README.md"
-keywords = ["did", "ed25519", "verifiable-credentials", "agent", "did-key"]
+keywords = ["did", "ed25519", "verifiable-vc", "agent", "did-key"]
 categories = ["cryptography", "authentication"]
 
 [dependencies]
